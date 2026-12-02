@@ -5,6 +5,7 @@
 
 ## Blogs
 
+- 2026-12-02 [No, AI didn't break RSA. Here's what Anthropic actually published.](https://www.legitsecurity.com/blog/no-ai-didnt-break-rsa-heres-what-anthropic-actually-published)
 - 2026-12-01 [Secrets in Hugging Face Spaces, revisited](https://www.legitsecurity.com/blog/secrets-in-hugging-face-spaces-revisited)
 - 2026-11-18 [Your coding agents are still shipping your secrets: the state of the VS Code Marketplace](https://www.legitsecurity.com/blog/your-coding-agents-are-still-shipping-your-secrets-the-state-of-the-vs-code-marketplace)
 - 2026-10-21 [Install scripts are yet another supply chain gap](https://medium.com/@kirill89/install-scripts-are-yet-another-supply-chain-gap-e95db4e15fa0)
